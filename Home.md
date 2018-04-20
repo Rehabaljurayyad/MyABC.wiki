@@ -1,4 +1,4 @@
-![](https://s31.postimg.cc/zdg1qnmq3/ic_launcher-web.png)
+![](https://image.ibb.co/cN4snS/abc_logo_copy.png)
 * It is an Android mobile application that supports fun alphabets learning to children.
 * It provides letters along with photos, sounds, and words.
 * It provides an attractive song video that facilitates the learning for children.
