@@ -5,9 +5,7 @@
 
 
 **Tools and Software to be used:**
-* Android Studio (API 26: Android 8.0 (O))
+* IDE like Android Studio
 * JDK 1.8.0_151
 * Android Emulator (Nexus_6_API_23)
 * JAVA Programming Language 
-* Multimedia
-* Netbeans 8.2
