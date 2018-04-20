@@ -4,8 +4,8 @@ This application contains 3 different functions/interfaces:
 1. **Play song** Interface: An attractive song will be played, this will help children to learn alphabet more quickly.
 
 Tools and Software to be used:
-Android Studio (API 26: Android 8.0 (O))
-JDK 1.8.0_151
-JAVA Programming Language 
-Multimedia
-Netbeans 8.2
+* Android Studio (API 26: Android 8.0 (O))
+* JDK 1.8.0_151
+* JAVA Programming Language 
+* Multimedia
+* Netbeans 8.2
