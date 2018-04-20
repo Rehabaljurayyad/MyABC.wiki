@@ -1,3 +1,5 @@
+![](https://s31.postimg.cc/zdg1qnmq3/ic_launcher-web.png)
+
 What is MyABC?
 * It is an Android mobile application that supports fun alphabets learning to children.
 * It provides letters along with photos, sounds, and words.
