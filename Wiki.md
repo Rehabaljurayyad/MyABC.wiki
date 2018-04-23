@@ -4,7 +4,7 @@
 1. **Play song** Interface: An attractive song will be played, this will help children to learn alphabet more quickly.
 
 
-**Tools and Software to be used:**
+**Tools and Software used:**
 * IDE like Android Studio
 * JDK 1.8.0_151
 * Android Emulator (Nexus_6_API_23)
